@@ -1,0 +1,1761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>✨ Thank You Amna Noor ✨</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Fredoka+One&family=Sacramento&family=Nunito:wght@300;400;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --pink: #ff6b9d;
+            --purple: #c44dff;
+            --yellow: #ffd93d;
+            --mint: #6bffb8;
+            --blue: #6bc5ff;
+            --peach: #ffb085;
+            --lavender: #e8d5f5;
+        }
+
+        body {
+            font-family: 'Nunito', sans-serif;
+            overflow-x: hidden;
+            cursor: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'><text y='24' font-size='24'>🌸</text></svg>"), auto;
+        }
+
+        /* ===== LOADING SCREEN ===== */
+        #loader {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: linear-gradient(135deg, #fce4ec, #f3e5f5, #e8eaf6, #e0f7fa);
+            background-size: 400% 400%;
+            animation: gradientShift 3s ease infinite;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 10000;
+            transition: opacity 0.8s ease, transform 0.8s ease;
+        }
+
+        #loader.hidden {
+            opacity: 0;
+            transform: scale(1.2);
+            pointer-events: none;
+        }
+
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .loader-emoji {
+            font-size: 60px;
+            animation: bounce 0.6s ease infinite alternate;
+        }
+
+        .loader-emoji:nth-child(2) { animation-delay: 0.1s; }
+        .loader-emoji:nth-child(3) { animation-delay: 0.2s; }
+        .loader-emoji:nth-child(4) { animation-delay: 0.3s; }
+        .loader-emoji:nth-child(5) { animation-delay: 0.4s; }
+
+        .loader-text {
+            font-family: 'Fredoka One', cursive;
+            font-size: 24px;
+            color: var(--purple);
+            margin-top: 20px;
+            animation: pulse 1.5s ease infinite;
+        }
+
+        .loader-bar-container {
+            width: 250px;
+            height: 12px;
+            background: rgba(255,255,255,0.5);
+            border-radius: 10px;
+            margin-top: 20px;
+            overflow: hidden;
+        }
+
+        .loader-bar {
+            height: 100%;
+            background: linear-gradient(90deg, var(--pink), var(--purple), var(--blue));
+            border-radius: 10px;
+            width: 0%;
+            transition: width 0.3s ease;
+        }
+
+        /* ===== MAIN CONTENT ===== */
+        #main-content {
+            display: none;
+            opacity: 0;
+            transition: opacity 1s ease;
+        }
+
+        #main-content.show {
+            display: block;
+            opacity: 1;
+        }
+
+        /* ===== FLOATING EMOJIS BACKGROUND ===== */
+        .floating-emojis {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            pointer-events: none;
+            z-index: 1;
+            overflow: hidden;
+        }
+
+        .floating-emoji {
+            position: absolute;
+            font-size: 24px;
+            animation: floatUp linear infinite;
+            opacity: 0.6;
+        }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 0; }
+            10% { opacity: 0.6; }
+            90% { opacity: 0.6; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* ===== CLICK SPARKLE EFFECT ===== */
+        .sparkle {
+            position: fixed;
+            pointer-events: none;
+            font-size: 20px;
+            z-index: 9999;
+            animation: sparkleAnim 0.8s ease forwards;
+        }
+
+        @keyframes sparkleAnim {
+            0% { transform: scale(0) rotate(0deg); opacity: 1; }
+            50% { transform: scale(1.5) rotate(180deg); opacity: 0.8; }
+            100% { transform: scale(0) rotate(360deg); opacity: 0; }
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+            background: linear-gradient(135deg, #fff5f5, #fef0ff, #f0f4ff, #f0fff4);
+            background-size: 300% 300%;
+            animation: heroGradient 8s ease infinite;
+            padding: 20px;
+        }
+
+        @keyframes heroGradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        .hero-badge {
+            background: linear-gradient(135deg, var(--pink), var(--purple));
+            color: white;
+            padding: 8px 24px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            animation: slideDown 1s ease 0.5s both;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .hero-name {
+            font-family: 'Sacramento', cursive;
+            font-size: clamp(60px, 12vw, 120px);
+            background: linear-gradient(135deg, var(--pink), var(--purple), var(--blue));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: slideUp 1s ease 0.8s both;
+            line-height: 1.2;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(30px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .hero-subtitle {
+            font-family: 'Baloo 2', cursive;
+            font-size: clamp(18px, 4vw, 28px);
+            color: #666;
+            margin-top: 10px;
+            animation: slideUp 1s ease 1.1s both;
+        }
+
+        .hero-subtitle span {
+            display: inline-block;
+            animation: wave 2s ease infinite;
+        }
+
+        @keyframes wave {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(20deg); }
+            75% { transform: rotate(-15deg); }
+        }
+
+        .scroll-hint {
+            position: absolute;
+            bottom: 30px;
+            animation: bounce 2s ease infinite, slideUp 1s ease 1.5s both;
+            font-size: 16px;
+            color: #999;
+        }
+
+        .scroll-hint .arrow {
+            display: block;
+            font-size: 30px;
+            animation: bounceDown 1.5s ease infinite;
+        }
+
+        @keyframes bounceDown {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(10px); }
+        }
+
+        @keyframes bounce {
+            from { transform: translateY(0); }
+            to { transform: translateY(-10px); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.5; }
+        }
+
+        /* ===== SECTION STYLES ===== */
+        section {
+            padding: 80px 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .section-title {
+            font-family: 'Fredoka One', cursive;
+            font-size: clamp(28px, 5vw, 42px);
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+        }
+
+        .section-title .emoji-left,
+        .section-title .emoji-right {
+            display: inline-block;
+            animation: wiggle 2s ease infinite;
+        }
+
+        .section-title .emoji-right {
+            animation-delay: 0.5s;
+        }
+
+        @keyframes wiggle {
+            0%, 100% { transform: rotate(0deg) scale(1); }
+            25% { transform: rotate(10deg) scale(1.1); }
+            75% { transform: rotate(-10deg) scale(1.1); }
+        }
+
+        /* ===== QUALITIES SECTION ===== */
+        .qualities-section {
+            background: linear-gradient(180deg, #fff, #fef6ff);
+        }
+
+        .qualities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .quality-card {
+            background: white;
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid transparent;
+        }
+
+        .quality-card::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: linear-gradient(135deg, rgba(255,107,157,0.1), rgba(196,77,255,0.1));
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .quality-card:hover::before {
+            opacity: 1;
+        }
+
+        .quality-card:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 15px 40px rgba(196,77,255,0.15);
+            border-color: var(--lavender);
+        }
+
+        .quality-card:active {
+            transform: scale(0.95);
+        }
+
+        .quality-emoji {
+            font-size: 50px;
+            display: block;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .quality-card:hover .quality-emoji {
+            transform: scale(1.3) rotate(10deg);
+        }
+
+        .quality-card h3 {
+            font-family: 'Baloo 2', cursive;
+            font-size: 20px;
+            color: var(--purple);
+            margin-bottom: 8px;
+        }
+
+        .quality-card p {
+            font-size: 14px;
+            color: #888;
+            line-height: 1.6;
+        }
+
+        .quality-card .hidden-msg {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease, margin 0.5s ease;
+            color: var(--pink);
+            font-weight: 600;
+            font-size: 13px;
+        }
+
+        .quality-card.revealed .hidden-msg {
+            max-height: 100px;
+            margin-top: 10px;
+        }
+
+        /* ===== QUOTE CAROUSEL ===== */
+        .quotes-section {
+            background: linear-gradient(135deg, #f5f0ff, #fff0f5, #f0f5ff);
+            min-height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .quote-container {
+            max-width: 700px;
+            margin: 0 auto;
+            text-align: center;
+            position: relative;
+            min-height: 200px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .quote-card {
+            background: white;
+            border-radius: 25px;
+            padding: 40px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            position: relative;
+            animation: fadeInQuote 0.6s ease;
+        }
+
+        @keyframes fadeInQuote {
+            from { transform: scale(0.8) rotateX(10deg); opacity: 0; }
+            to { transform: scale(1) rotateX(0deg); opacity: 1; }
+        }
+
+        .quote-card .big-quote {
+            font-size: 60px;
+            color: var(--lavender);
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            font-family: Georgia, serif;
+        }
+
+        .quote-card p {
+            font-size: clamp(16px, 3vw, 22px);
+            color: #555;
+            line-height: 1.8;
+            font-style: italic;
+        }
+
+        .quote-card .quote-author {
+            margin-top: 15px;
+            font-style: normal;
+            color: var(--pink);
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .quote-nav {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .quote-btn {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: none;
+            background: white;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+            font-size: 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .quote-btn:hover {
+            background: var(--purple);
+            color: white;
+            transform: scale(1.1);
+        }
+
+        .quote-btn:active {
+            transform: scale(0.9);
+        }
+
+        /* ===== MOOD INTERACTION SECTION ===== */
+        .mood-section {
+            background: linear-gradient(135deg, #fff5f0, #f5f0ff);
+            text-align: center;
+        }
+
+        .mood-question {
+            font-family: 'Baloo 2', cursive;
+            font-size: clamp(20px, 4vw, 30px);
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .mood-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .mood-btn {
+            padding: 15px 25px;
+            border-radius: 50px;
+            border: 2px solid #eee;
+            background: white;
+            font-size: 16px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-family: 'Nunito', sans-serif;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .mood-btn:hover {
+            transform: scale(1.1) rotate(-3deg);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .mood-btn:active {
+            transform: scale(0.9);
+        }
+
+        .mood-btn.happy:hover { border-color: var(--yellow); background: #fffde7; }
+        .mood-btn.sad:hover { border-color: var(--blue); background: #e3f2fd; }
+        .mood-btn.angry:hover { border-color: var(--pink); background: #fce4ec; }
+        .mood-btn.calm:hover { border-color: var(--mint); background: #e8f5e9; }
+        .mood-btn.loved:hover { border-color: var(--peach); background: #fff3e0; }
+
+        .mood-response {
+            margin-top: 30px;
+            padding: 25px;
+            border-radius: 20px;
+            background: white;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            display: none;
+            animation: popIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        @keyframes popIn {
+            from { transform: scale(0.5); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        .mood-response .response-emoji {
+            font-size: 50px;
+            display: block;
+            margin-bottom: 10px;
+        }
+
+        .mood-response .response-text {
+            font-size: 16px;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* ===== LETTER SECTION ===== */
+        .letter-section {
+            background: linear-gradient(135deg, #fef9f0, #fff5f5);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .envelope-container {
+            perspective: 1000px;
+            cursor: pointer;
+            max-width: 600px;
+            width: 100%;
+        }
+
+        .envelope {
+            position: relative;
+            background: linear-gradient(135deg, #f8e8d0, #f5d5b8);
+            border-radius: 15px;
+            padding: 40px 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .envelope:hover {
+            transform: rotateX(5deg) rotateY(-5deg);
+        }
+
+        .envelope-flap {
+            position: absolute;
+            top: -2px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 120px solid transparent;
+            border-right: 120px solid transparent;
+            border-top: 80px solid #e8c9a0;
+            transition: transform 0.6s ease;
+            transform-origin: top center;
+            z-index: 2;
+        }
+
+        .envelope.opened .envelope-flap {
+            transform: translateX(-50%) rotateX(180deg);
+        }
+
+        .letter-paper {
+            background: white;
+            border-radius: 10px;
+            padding: 35px;
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.6s ease 0.2s;
+        }
+
+        .envelope.opened .letter-paper {
+            transform: translateY(-10px);
+        }
+
+        .letter-paper::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: repeating-linear-gradient(
+                transparent,
+                transparent 31px,
+                #f0e6ff 31px,
+                #f0e6ff 32px
+            );
+            pointer-events: none;
+        }
+
+        .letter-paper h3 {
+            font-family: 'Sacramento', cursive;
+            font-size: 36px;
+            color: var(--purple);
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .letter-paper p {
+            font-size: 15px;
+            color: #666;
+            line-height: 2;
+            position: relative;
+            z-index: 1;
+            margin-bottom: 10px;
+        }
+
+        .letter-paper .signature {
+            font-family: 'Sacramento', cursive;
+            font-size: 24px;
+            color: var(--pink);
+            margin-top: 20px;
+            text-align: right;
+        }
+
+        .click-hint {
+            text-align: center;
+            color: #aaa;
+            font-size: 14px;
+            margin-top: 15px;
+            animation: pulse 2s ease infinite;
+        }
+
+        /* ===== COMPLIMENT GENERATOR ===== */
+        .compliment-section {
+            background: linear-gradient(135deg, #f0fff4, #f0f5ff);
+            text-align: center;
+        }
+
+        .compliment-btn {
+            padding: 18px 40px;
+            border-radius: 50px;
+            border: none;
+            background: linear-gradient(135deg, var(--pink), var(--purple));
+            color: white;
+            font-size: 18px;
+            font-family: 'Baloo 2', cursive;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 5px 20px rgba(196,77,255,0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .compliment-btn::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.3) 0%, transparent 60%);
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .compliment-btn:hover::before {
+            opacity: 1;
+        }
+
+        .compliment-btn:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 30px rgba(196,77,255,0.4);
+        }
+
+        .compliment-btn:active {
+            transform: scale(0.95);
+        }
+
+        .compliment-display {
+            margin-top: 30px;
+            font-size: clamp(18px, 3vw, 24px);
+            color: #555;
+            min-height: 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .compliment-display span {
+            animation: fadeInUp 0.5s ease;
+        }
+
+        @keyframes fadeInUp {
+            from { transform: translateY(20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        /* ===== FRIENDSHIP METER ===== */
+        .meter-section {
+            background: linear-gradient(135deg, #fff0f5, #f5f0ff);
+            text-align: center;
+        }
+
+        .meter-container {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .meter-bar-bg {
+            width: 100%;
+            height: 30px;
+            background: #eee;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 20px 0;
+        }
+
+        .meter-bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, var(--yellow), var(--pink), var(--purple));
+            border-radius: 15px;
+            width: 0%;
+            transition: width 2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .meter-label {
+            font-family: 'Baloo 2', cursive;
+            font-size: 22px;
+            color: var(--purple);
+        }
+
+        .meter-value {
+            font-family: 'Fredoka One', cursive;
+            font-size: 48px;
+            background: linear-gradient(135deg, var(--pink), var(--purple));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        /* ===== MEMORY JAR ===== */
+        .jar-section {
+            background: linear-gradient(135deg, #f0f8ff, #fff0f5);
+            text-align: center;
+        }
+
+        .jar-container {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .jar {
+            width: 200px;
+            height: 250px;
+            margin: 20px auto;
+            position: relative;
+            cursor: pointer;
+            transition: transform 0.3s ease;
+        }
+
+        .jar:hover {
+            transform: rotate(-5deg);
+        }
+
+        .jar-body {
+            width: 100%;
+            height: 200px;
+            background: rgba(255,255,255,0.8);
+            border: 3px solid #ddd;
+            border-radius: 0 0 20px 20px;
+            position: absolute;
+            bottom: 0;
+            overflow: hidden;
+        }
+
+        .jar-lid {
+            width: 120px;
+            height: 30px;
+            background: linear-gradient(135deg, var(--pink), var(--purple));
+            border-radius: 10px 10px 0 0;
+            margin: 0 auto;
+            position: relative;
+            left: 40px;
+        }
+
+        .jar-note {
+            position: absolute;
+            width: 60px;
+            height: 20px;
+            border-radius: 3px;
+            animation: dropIn 0.5s ease both;
+        }
+
+        @keyframes dropIn {
+            from { transform: translateY(-100px) rotate(0deg); opacity: 0; }
+            to { transform: translateY(0) rotate(var(--rotate)); opacity: 1; }
+        }
+
+        .jar-message {
+            margin-top: 20px;
+            padding: 20px;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+            display: none;
+            animation: popIn 0.5s ease;
+        }
+
+        .jar-message.show {
+            display: block;
+        }
+
+        .jar-message p {
+            color: #666;
+            font-size: 16px;
+            line-height: 1.6;
+        }
+
+        /* ===== FUN FACTS TICKER ===== */
+        .ticker-section {
+            background: linear-gradient(135deg, var(--pink), var(--purple));
+            padding: 15px 0;
+            overflow: hidden;
+        }
+
+        .ticker-wrap {
+            display: flex;
+            animation: ticker 20s linear infinite;
+        }
+
+        .ticker-item {
+            white-space: nowrap;
+            padding: 0 40px;
+            color: white;
+            font-family: 'Baloo 2', cursive;
+            font-size: 18px;
+        }
+
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        /* ===== THANK YOU BUTTON ===== */
+        .final-section {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #fff5f5, #fef0ff, #f0f4ff);
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .final-text {
+            font-family: 'Fredoka One', cursive;
+            font-size: clamp(24px, 5vw, 40px);
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .final-btn {
+            padding: 20px 50px;
+            border-radius: 60px;
+            border: none;
+            background: linear-gradient(135deg, var(--pink), var(--purple), var(--blue));
+            background-size: 200% 200%;
+            animation: gradientShift 3s ease infinite;
+            color: white;
+            font-size: 22px;
+            font-family: 'Baloo 2', cursive;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 30px rgba(196,77,255,0.3);
+        }
+
+        .final-btn:hover {
+            transform: scale(1.1);
+            box-shadow: 0 12px 40px rgba(196,77,255,0.5);
+        }
+
+        .final-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* ===== CONFETTI ===== */
+        .confetti-piece {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            z-index: 9998;
+            pointer-events: none;
+        }
+
+        @keyframes confettiFall {
+            0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(110vh) rotate(720deg); opacity: 0; }
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            background: linear-gradient(135deg, #2d1b4e, #1a1a2e);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .footer p {
+            font-size: 16px;
+            opacity: 0.8;
+            margin-bottom: 10px;
+        }
+
+        .footer .hearts {
+            font-size: 30px;
+            animation: pulse 1.5s ease infinite;
+        }
+
+        /* ===== SECRET EASTER EGG ===== */
+        .easter-egg {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, var(--pink), var(--purple));
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            cursor: pointer;
+            z-index: 100;
+            transition: all 0.3s ease;
+            box-shadow: 0 3px 15px rgba(196,77,255,0.3);
+        }
+
+        .easter-egg:hover {
+            transform: scale(1.2) rotate(15deg);
+        }
+
+        .easter-egg:active {
+            transform: scale(0.8);
+        }
+
+        .easter-egg-popup {
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            background: white;
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+            max-width: 300px;
+            display: none;
+            z-index: 101;
+            animation: popIn 0.5s ease;
+        }
+
+        .easter-egg-popup.show {
+            display: block;
+        }
+
+        .easter-egg-popup p {
+            color: #555;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* ===== CLICK COUNTER ===== */
+        .click-counter {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: white;
+            border-radius: 50px;
+            padding: 8px 16px;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.1);
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--purple);
+            z-index: 100;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        /* ===== ANIMATIONS FOR SCROLL REVEAL ===== */
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 600px) {
+            .qualities-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .envelope-flap {
+                border-left: 80px solid transparent;
+                border-right: 80px solid transparent;
+                border-top: 60px solid #e8c9a0;
+            }
+
+            .letter-paper {
+                padding: 25px 20px;
+            }
+        }
+
+        /* ===== RAINBOW TEXT ANIMATION ===== */
+        .rainbow-text {
+            background: linear-gradient(90deg, var(--pink), var(--yellow), var(--mint), var(--blue), var(--purple), var(--pink));
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: rainbow 3s linear infinite;
+        }
+
+        @keyframes rainbow {
+            0% { background-position: 0% center; }
+            100% { background-position: 200% center; }
+        }
+
+        /* ===== TOOLTIP ===== */
+        .tooltip {
+            position: fixed;
+            background: #333;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 8px;
+            font-size: 13px;
+            pointer-events: none;
+            z-index: 9999;
+            opacity: 0;
+            transition: opacity 0.3s ease;
+        }
+
+        .tooltip.show {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- LOADING SCREEN -->
+    <div id="loader">
+        <div style="display:flex;gap:10px;margin-bottom:15px;">
+            <span class="loader-emoji">🌸</span>
+            <span class="loader-emoji">✨</span>
+            <span class="loader-emoji">💜</span>
+            <span class="loader-emoji">✨</span>
+            <span class="loader-emoji">🌸</span>
+        </div>
+        <div class="loader-text">Preparing something special for Amna...</div>
+        <div class="loader-bar-container">
+            <div class="loader-bar" id="loaderBar"></div>
+        </div>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div id="main-content">
+
+        <!-- FLOATING EMOJIS -->
+        <div class="floating-emojis" id="floatingEmojis"></div>
+
+        <!-- CLICK COUNTER -->
+        <div class="click-counter" id="clickCounter">
+            <span>👆</span> <span id="clickCount">0</span> clicks of joy!
+        </div>
+
+        <!-- HERO SECTION -->
+        <section class="hero">
+            <div class="hero-badge">🌟 A Special Appreciation Page 🌟</div>
+            <h1 class="hero-name">Amna Noor</h1>
+            <p class="hero-subtitle">
+                <span>Y</span><span>o</span><span>u</span><span>r</span><span> </span>
+                <span>K</span><span>i</span><span>n</span><span>d</span><span>n</span><span>e</span><span>s</span><span>s</span><span> </span>
+                <span>M</span><span>a</span><span>t</span><span>t</span><span>e</span><span>r</span><span>s</span>
+                <span> </span>
+                <span>✨</span>
+            </h1>
+            <div class="scroll-hint">
+                Scroll down for surprises
+                <span class="arrow">⬇️</span>
+            </div>
+        </section>
+
+        <!-- TICKER -->
+        <div class="ticker-section">
+            <div class="ticker-wrap" id="ticker">
+                <span class="ticker-item">⭐ Best Class Fellow Ever ⭐</span>
+                <span class="ticker-item">💜 So Understanding 💜</span>
+                <span class="ticker-item">🌸 Always There To Listen 🌸</span>
+                <span class="ticker-item">😤 Cute When Angry 😤</span>
+                <span class="ticker-item">🌟 Makes Everyone's Day Better 🌟</span>
+                <span class="ticker-item">💐 A True Friend 💐</span>
+                <span class="ticker-item">🦋 Amazing Personality 🦋</span>
+                <span class="ticker-item">🌈 Pure Gold 🌈</span>
+                <span class="ticker-item">⭐ Best Class Fellow Ever ⭐</span>
+                <span class="ticker-item">💜 So Understanding 💜</span>
+                <span class="ticker-item">🌸 Always There To Listen 🌸</span>
+                <span class="ticker-item">😤 Cute When Angry 😤</span>
+                <span class="ticker-item">🌟 Makes Everyone's Day Better 🌟</span>
+                <span class="ticker-item">💐 A True Friend 💐</span>
+                <span class="ticker-item">🦋 Amazing Personality 🦋</span>
+                <span class="ticker-item">🌈 Pure Gold 🌈</span>
+            </div>
+        </div>
+
+        <!-- QUALITIES SECTION -->
+        <section class="qualities-section">
+            <h2 class="section-title reveal">
+                <span class="emoji-left">🌸</span>
+                Why You're Amazing
+                <span class="emoji-right">🌸</span>
+            </h2>
+            <div class="qualities-grid">
+                <div class="quality-card reveal" onclick="revealCard(this)">
+                    <span class="quality-emoji">👂</span>
+                    <h3>The Best Listener</h3>
+                    <p>Whenever I feel low, talking to you makes everything better</p>
+                    <div class="hidden-msg">💜 You have this magical way of making heavy feelings lighter!</div>
+                </div>
+                <div class="quality-card reveal" onclick="revealCard(this)">
+                    <span class="quality-emoji">😤💕</span>
+                    <h3>Cute When Angry</h3>
+                    <p>That little angry face? Adorable! Don't change it!</p>
+                    <div class="hidden-msg">🌸 Your angry face is like a grumpy kitten — impossible not to love!</div>
+                </div>
+                <div class="quality-card reveal" onclick="revealCard(this)">
+                    <span class="quality-emoji">🧠</span>
+                    <h3>Super Understanding</h3>
+                    <p>You understand people without them saying everything</p>
+                    <div class="hidden-msg">✨ That emotional intelligence is a rare gift, Amna!</div>
+                </div>
+                <div class="quality-card reveal" onclick="revealCard(this)">
+                    <span class="quality-emoji">🤝</span>
+                    <h3>Best Class Fellow</h3>
+                    <p>Not everyone gets a class fellow as wonderful as you</p>
+                    <div class="hidden-msg">🏆 I won the class fellow lottery with you!</div>
+                </div>
+                <div class="quality-card reveal" onclick="revealCard(this)">
+                    <span class="quality-emoji">🌈</span>
+                    <h3>Mood Lifter</h3>
+                    <p>Just your presence makes the day 10x better</p>
+                    <div class="hidden-msg">☀️ You're like human sunshine on cloudy days!</div>
+                </div>
+                <div class="quality-card reveal" onclick="revealCard(this)">
+                    <span class="quality-emoji">💪</span>
+                    <h3>Strong & Kind</h3>
+                    <p>That mix of fiery personality and soft heart is everything</p>
+                    <div class="hidden-msg">🔥 Strong enough to stand up, kind enough to lift others up!</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- QUOTES SECTION -->
+        <section class="quotes-section">
+            <h2 class="section-title reveal">
+                <span class="emoji-left">💬</span>
+                Words For You
+                <span class="emoji-right">💬</span>
+            </h2>
+            <div class="quote-container">
+                <div class="quote-card" id="quoteCard">
+                    <span class="big-quote">"</span>
+                    <p id="quoteText">A good class fellow is hard to find, impossible to forget, and priceless to have. That's you, Amna!</p>
+                    <div class="quote-author" id="quoteAuthor">— For the Best Class Fellow 🌟</div>
+                </div>
+            </div>
+            <div class="quote-nav">
+                <button class="quote-btn" onclick="changeQuote(-1)">⬅️</button>
+                <button class="quote-btn" onclick="changeQuote(1)">➡️</button>
+            </div>
+        </section>
+
+        <!-- MOOD SECTION -->
+        <section class="mood-section">
+            <h2 class="section-title reveal">
+                <span class="emoji-left">🎭</span>
+                How Are You Feeling?
+                <span class="emoji-right">🎭</span>
+            </h2>
+            <p class="mood-question reveal">Click how you feel right now, Amna! 👇</p>
+            <div class="mood-buttons reveal">
+                <button class="mood-btn happy" onclick="showMood('happy')">😊 Happy</button>
+                <button class="mood-btn sad" onclick="showMood('sad')">😢 Sad</button>
+                <button class="mood-btn angry" onclick="showMood('angry')">😤 Angry</button>
+                <button class="mood-btn calm" onclick="showMood('calm')">😌 Calm</button>
+                <button class="mood-btn loved" onclick="showMood('loved')">🥰 Appreciated</button>
+            </div>
+            <div class="mood-response" id="moodResponse">
+                <span class="response-emoji" id="responseEmoji"></span>
+                <p class="response-text" id="responseText"></p>
+            </div>
+        </section>
+
+        <!-- COMPLIMENT GENERATOR -->
+        <section class="compliment-section">
+            <h2 class="section-title reveal">
+                <span class="emoji-left">🎁</span>
+                Compliment Generator
+                <span class="emoji-right">🎁</span>
+            </h2>
+            <p class="reveal" style="color:#888;margin-bottom:25px;">Tap the button to get a random compliment for Amna!</p>
+            <button class="compliment-btn reveal" onclick="generateCompliment()">
+                🎀 Generate Compliment 🎀
+            </button>
+            <div class="compliment-display" id="complimentDisplay"></div>
+        </section>
+
+        <!-- FRIENDSHIP METER -->
+        <section class="meter-section">
+            <h2 class="section-title reveal">
+                <span class="emoji-left">📊</span>
+                Amna Appreciation Meter
+                <span class="emoji-right">📊</span>
+            </h2>
+            <div class="meter-container reveal" onclick="animateMeter()">
+                <div class="meter-value" id="meterValue">0%</div>
+                <div class="meter-bar-bg">
+                    <div class="meter-bar-fill" id="meterFill"></div>
+                </div>
+                <div class="meter-label" id="meterLabel">Click to fill the meter! 👆</div>
+            </div>
+        </section>
+
+        <!-- LETTER SECTION -->
+        <section class="letter-section">
+            <div class="envelope-container reveal">
+                <div class="envelope" id="envelope" onclick="toggleEnvelope()">
+                    <div class="envelope-flap"></div>
+                    <div class="letter-paper">
+                        <h3>Dear Amna Noor,</h3>
+                        <p>
+                            I just wanted to take a moment to tell you how incredibly grateful I am to have you as my class fellow. 🌸
+                        </p>
+                        <p>
+                            There are days when I feel really low, and honestly, just talking to you makes everything feel okay again. You have this rare gift of understanding people — sometimes even before they finish explaining. That's not something everyone can do. ✨
+                        </p>
+                        <p>
+                            Yes, you get a little angry sometimes 😤... but honestly? That's what makes you so cute and real! You're not fake, you're genuine, and that's exactly why people love being around you.
+                        </p>
+                        <p>
+                            Thank you for being the amazing class fellow you are. Thank you for listening, for understanding, for being there, and for simply being <strong>Amna Noor</strong>. 💜
+                        </p>
+                        <p>
+                            You truly make the classroom (and life) a better place!
+                        </p>
+                        <div class="signature">
+                            With gratitude & appreciation 💐
+                        </div>
+                    </div>
+                </div>
+                <div class="click-hint">📬 Tap the envelope to open it!</div>
+            </div>
+        </section>
+
+        <!-- MEMORY JAR -->
+        <section class="jar-section">
+            <h2 class="section-title reveal">
+                <span class="emoji-left">🫙</span>
+                Gratitude Jar
+                <span class="emoji-right">🫙</span>
+            </h2>
+            <p class="reveal" style="color:#888;margin-bottom:10px;">Click the jar to pull out a gratitude note!</p>
+            <div class="jar-container reveal">
+                <div class="jar" id="jar" onclick="pullFromJar()">
+                    <div class="jar-lid"></div>
+                    <div class="jar-body" id="jarBody">
+                    </div>
+                </div>
+                <div class="jar-message" id="jarMessage">
+                    <p id="jarText"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FINAL SECTION -->
+        <section class="final-section">
+            <h2 class="final-text reveal">
+                One Last Thing, Amna... 🌸
+            </h2>
+            <p class="reveal" style="color:#888;font-size:18px;max-width:500px;margin-bottom:30px;">
+                You deserve to know how wonderful you are. Never change that beautiful soul of yours! 💜
+            </p>
+            <button class="final-btn reveal" onclick="finalSurprise()">
+                🎉 Click For A Final Surprise 🎉
+            </button>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <div class="hearts">💜🌸💜🌸💜</div>
+            <p style="margin-top:15px;">Made with gratitude & appreciation for Amna Noor</p>
+            <p style="font-size:13px;opacity:0.5;">A true friend & the best class fellow ever ✨</p>
+        </footer>
+    </div>
+
+    <!-- EASTER EGG -->
+    <div class="easter-egg" id="easterEgg" onclick="toggleEasterEgg()">🌸</div>
+    <div class="easter-egg-popup" id="easterEggPopup">
+        <p>🤫 <strong>Secret Message:</strong><br><br>
+        Amna, even on your worst days, you're still better than most people on their best days. Never forget that! 💜✨</p>
+    </div>
+
+    <!-- SPARKLE ELEMENTS -->
+    <div class="sparkle" id="sparkle"></div>
+
+    <script>
+        // ===== LOADING SCREEN =====
+        let loadProgress = 0;
+        const loaderBar = document.getElementById('loaderBar');
+        const loader = document.getElementById('loader');
+        const mainContent = document.getElementById('main-content');
+
+        const loadingMessages = [
+            "Gathering sparkles... ✨",
+            "Picking the cutest emojis... 🌸",
+            "Writing kind words... 💜",
+            "Adding confetti... 🎉",
+            "Making it extra special... 🎀",
+            "Almost ready... 💫",
+            "Done! 🌟"
+        ];
+
+        const loadInterval = setInterval(() => {
+            loadProgress += Math.random() * 15 + 5;
+            if (loadProgress > 100) loadProgress = 100;
+            loaderBar.style.width = loadProgress + '%';
+
+            const msgIndex = Math.min(Math.floor(loadProgress / 15), loadingMessages.length - 1);
+            document.querySelector('.loader-text').textContent = loadingMessages[msgIndex];
+
+            if (loadProgress >= 100) {
+                clearInterval(loadInterval);
+                setTimeout(() => {
+                    loader.classList.add('hidden');
+                    mainContent.classList.add('show');
+                    initFloatingEmojis();
+                    animateMeter();
+                }, 500);
+            }
+        }, 300);
+
+        // ===== FLOATING EMOJIS =====
+        const emojiList = ['🌸', '✨', '💜', '🌟', '🦋', '💐', '🌺', '⭐', '🌷', '💫', '🎀', '🌼', '🍀', '💕', '🌻'];
+
+        function initFloatingEmojis() {
+            const container = document.getElementById('floatingEmojis');
+            for (let i = 0; i < 20; i++) {
+                setTimeout(() => {
+                    createFloatingEmoji(container);
+                }, i * 500);
+            }
+            setInterval(() => {
+                createFloatingEmoji(container);
+            }, 3000);
+        }
+
+        function createFloatingEmoji(container) {
+            const emoji = document.createElement('span');
+            emoji.classList.add('floating-emoji');
+            emoji.textContent = emojiList[Math.floor(Math.random() * emojiList.length)];
+            emoji.style.left = Math.random() * 100 + '%';
+            emoji.style.fontSize = (Math.random() * 20 + 16) + 'px';
+            emoji.style.animationDuration = (Math.random() * 10 + 10) + 's';
+            emoji.style.animationDelay = Math.random() * 5 + 's';
+            container.appendChild(emoji);
+
+            setTimeout(() => emoji.remove(), 20000);
+        }
+
+        // ===== CLICK SPARKLE EFFECT =====
+        let totalClicks = 0;
+        const clickCountEl = document.getElementById('clickCount');
+
+        document.addEventListener('click', (e) => {
+            totalClicks++;
+            clickCountEl.textContent = totalClicks;
+
+            const sparkle = document.createElement('span');
+            sparkle.classList.add('sparkle');
+            sparkle.textContent = ['✨', '⭐', '💫', '🌟', '💜', '🌸'][Math.floor(Math.random() * 6)];
+            sparkle.style.left = e.clientX - 10 + 'px';
+            sparkle.style.top = e.clientY - 10 + 'px';
+            sparkle.style.fontSize = (Math.random() * 15 + 15) + 'px';
+            document.body.appendChild(sparkle);
+
+            setTimeout(() => sparkle.remove(), 800);
+        });
+
+        // ===== QUALITY CARDS =====
+        function revealCard(card) {
+            card.classList.toggle('revealed');
+            if (card.classList.contains('revealed')) {
+                createMiniConfetti(card);
+            }
+        }
+
+        function createMiniConfetti(element) {
+            const rect = element.getBoundingClientRect();
+            const colors = ['#ff6b9d', '#c44dff', '#ffd93d', '#6bffb8', '#6bc5ff', '#ffb085'];
+
+            for (let i = 0; i < 15; i++) {
+                const confetti = document.createElement('div');
+                confetti.style.position = 'fixed';
+                confetti.style.left = rect.left + rect.width / 2 + 'px';
+                confetti.style.top = rect.top + rect.height / 2 + 'px';
+                confetti.style.width = '8px';
+                confetti.style.height = '8px';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+                confetti.style.pointerEvents = 'none';
+                confetti.style.zIndex = '9999';
+                confetti.style.transition = 'all 0.8s ease';
+                document.body.appendChild(confetti);
+
+                setTimeout(() => {
+                    confetti.style.transform = `translate(${(Math.random() - 0.5) * 200}px, ${(Math.random() - 0.5) * 200}px) rotate(${Math.random() * 360}deg)`;
+                    confetti.style.opacity = '0';
+                }, 10);
+
+                setTimeout(() => confetti.remove(), 900);
+            }
+        }
+
+        // ===== QUOTES =====
+        const quotes = [
+            { text: "A good class fellow is hard to find, impossible to forget, and priceless to have. That's you, Amna!", author: "— For the Best Class Fellow 🌟" },
+            { text: "Some people make the world special just by being in it. You're one of those people!", author: "— True Words 💜" },
+            { text: "The best kind of people are the ones who bring light into a room just by walking in. Thank you for being that person!", author: "— From Grateful Heart 🌸" },
+            { text: "You don't just sit next to someone in class — you sit next to someone who makes the whole class better. That's you!", author: "— Class Fellow Appreciation 🎓" },
+            { text: "Behind every good day is someone who made it better. Today, that someone is Amna Noor!", author: "— Daily Gratitude ✨" },
+            { text: "Real friendship isn't about being inseparable. It's about being separated and nothing changes. You're that kind of friend!", author: "— Friendship Truths 🤝" },
+            { text: "In a world full of temporary things, your kindness is a permanent feeling in my heart!", author: "— With Love & Gratitude 💐" },
+            { text: "Not all heroes wear capes. Some sit in the same class and make everything better just by being themselves!", author: "— Hero Appreciation 🦸‍♀️" },
+        ];
+
+        let currentQuote = 0;
+
+        function changeQuote(direction) {
+            currentQuote += direction;
+            if (currentQuote < 0) currentQuote = quotes.length - 1;
+            if (currentQuote >= quotes.length) currentQuote = 0;
+
+            const card = document.getElementById('quoteCard');
+            card.style.animation = 'none';
+            setTimeout(() => {
+                document.getElementById('quoteText').textContent = quotes[currentQuote].text;
+                document.getElementById('quoteAuthor').textContent = quotes[currentQuote].author;
+                card.style.animation = 'fadeInQuote 0.6s ease';
+            }, 50);
+        }
+
+        // Auto-rotate quotes
+        setInterval(() => changeQuote(1), 8000);
+
+        // ===== MOOD SECTION =====
+        const moodResponses = {
+            happy: {
+                emoji: '🎉',
+                text: "Yay! Your happiness makes the world brighter, Amna! Keep that beautiful smile going — it's contagious! 😊✨"
+            },
+            sad: {
+                emoji: '🤗',
+                text: "It's okay to feel sad sometimes. Remember, just like you're always there for others when they're down, this page is here for YOU! You're loved and appreciated more than you know! 💜🌸"
+            },
+            angry: {
+                emoji: '😤💕',
+                text: "Aww, even your angry side is cute! But seriously, take a deep breath... 🌬️ You're amazing and nothing can change that! Want me to tell you why you're awesome? You already know! 😄"
+            },
+            calm: {
+                emoji: '🧘‍♀️',
+                text: "That peaceful vibe suits you so well! Enjoy this moment of calm, Amna. You deserve all the peace in the world! 🌿✨"
+            },
+            loved: {
+                emoji: '💜',
+                text: "You SHOULD feel appreciated! Because you truly ARE! This whole page is proof of how much you mean to those around you. Never doubt your worth! 🌟💐"
+            }
+        };
+
+        function showMood(mood) {
+            const response = document.getElementById('moodResponse');
+            response.style.display = 'none';
+            setTimeout(() => {
+                response.style.display = 'block';
+                response.style.animation = 'none';
+                setTimeout(() => {
+                    response.style.animation = 'popIn 0.5s ease';
+                    document.getElementById('responseEmoji').textContent = moodResponses[mood].emoji;
+                    document.getElementById('responseText').textContent = moodResponses[mood].text;
+                }, 10);
+            }, 100);
+
+            createMiniConfetti(document.getElementById('moodResponse'));
+        }
+
+        // ===== COMPLIMENT GENERATOR =====
+        const compliments = [
+            "Amna, your understanding nature is a superpower not everyone has! 🦸‍♀️",
+            "The world needs more people like you — genuine, kind, and a little feisty! 😤💕",
+            "You're the kind of class fellow everyone wishes they had! 🌟",
+            "Your presence alone makes difficult days easier! ☀️",
+            "That mix of anger and cuteness? Absolutely iconic! 😄🌸",
+            "You listen like a true friend and care like family! 💜",
+            "Amna Noor: making the classroom a better place, one day at a time! 🎓",
+            "You're proof that the best people are a little bit sassy and a whole lot of kind! ✨",
+            "If kindness were a currency, you'd be a billionaire! 💰💕",
+            "Your empathy is your greatest strength — never lose it! 🌈",
+            "You're not just a good class fellow, you're a good HUMAN being! 🏆",
+            "The way you understand people without them saying everything is truly magical! 🪄",
+            "You're like a cup of tea on a rainy day — warm, comforting, and perfect! ☕🌧️",
+            "Amna, you're the 'Noor' (light) in everyone's day! That's literally what your name means! 💡🌸",
+            "Even your 'angry face' could make someone's day better — that's a talent! 😤✨",
+        ];
+
+        let lastCompliment = -1;
+
+        function generateCompliment() {
+            let index;
+            do {
+                index = Math.floor(Math.random() * compliments.length);
+            } while (index === lastCompliment);
+            lastCompliment = index;
+
+            const display = document.getElementById('complimentDisplay');
+            display.innerHTML = '<span>' + compliments[index] + '</span>';
+            display.style.animation = 'none';
+            setTimeout(() => {
+                display.style.animation = '';
+            }, 10);
+
+            // Create confetti burst
+            for (let i = 0; i < 30; i++) {
+                setTimeout(() => createConfettiPiece(), i * 30);
+            }
+        }
+
+        function createConfettiPiece() {
+            const confetti = document.createElement('div');
+            confetti.classList.add('confetti-piece');
+            const colors = ['#ff6b9d', '#c44dff', '#ffd93d', '#6bffb8', '#6bc5ff', '#ffb085', '#ff4757', '#2ed573'];
+            confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+            confetti.style.left = Math.random() * 100 + 'vw';
+            confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '2px';
+            confetti.style.width = Math.random() * 8 + 5 + 'px';
+            confetti.style.height = Math.random() * 8 + 5 + 'px';
+            confetti.style.animation = `confettiFall ${Math.random() * 2 + 1.5}s linear forwards`;
+            document.body.appendChild(confetti);
+            setTimeout(() => confetti.remove(), 4000);
+        }
+
+        // ===== FRIENDSHIP METER =====
+        let meterAnimated = false;
+
+        function animateMeter() {
+            if (meterAnimated) return;
+            meterAnimated = true;
+
+            const fill = document.getElementById('meterFill');
+            const value = document.getElementById('meterValue');
+            const label = document.getElementById('meterLabel');
+
+            fill.style.width = '100%';
+
+            let count = 0;
+            const interval = setInterval(() => {
+                count += 1;
+                value.textContent = count + '%';
+                if (count === 25) label.textContent = "Filling up... 💜";
+                if (count === 50) label.textContent = "Halfway there! 🌸";
+                if (count === 75) label.textContent = "Almost full! ✨";
+                if (count === 99) label.textContent = "Wait for it... 🎉";
+                if (count >= 100) {
+                    clearInterval(interval);
+                    value.textContent = '∞%';
+                    label.textContent = "OFF THE CHARTS! Amna appreciation is infinite! 🌟💜";
+                    for (let i = 0; i < 50; i++) {
+                        setTimeout(() => createConfettiPiece(), i * 50);
+                    }
+                }
+            }, 40);
+        }
+
+        // ===== ENVELOPE =====
+        let envelopeOpen = false;
+
+        function toggleEnvelope() {
+            const envelope = document.getElementById('envelope');
+            envelopeOpen = !envelopeOpen;
+            if (envelopeOpen) {
+                envelope.classList.add('opened');
+                for (let i = 0; i < 20; i++) {
+                    setTimeout(() => createConfettiPiece(), i * 50);
+                }
+            } else {
+                envelope.classList.remove('opened');
+            }
+        }
+
+        // ===== GRATITUDE JAR =====
+        const jarNotes = [
+            "Thank you for always being there when I need someone to talk to! 💜",
+            "Your understanding nature is a gift to everyone around you! 🎁",
+            "Even your 'angry' moments are adorable — never change! 😤💕",
+            "You make being in class actually enjoyable! 🎓",
+            "The world is better because Amna Noor is in it! 🌍✨",
+            "Your kindness costs nothing but means everything! 💐",
+            "You're the definition of a good human being! 🌟",
+            "Thank you for being YOU — no changes needed! 🌸",
+            "Your 'Noor' (light) brightens every room! 💡",
+            "Some people deserve a whole page dedicated to them. You're one of them! 📝✨",
+            "You're like a warm hug in human form! 🤗",
+            "The classroom wouldn't be the same without you! 🏫",
+            "Your friendship is one of my greatest blessings! 🍀",
+            "Keep being the amazing, slightly-sassy, totally wonderful person you are! 😄",
+            "You deserve all the happiness in the world, Amna! 🌈"
+        ];
+
+        let jarClickCount = 0;
+        const noteColors = ['#fce4ec', '#f3e5f5', '#e8eaf6', '#e0f7fa', '#fff3e0', '#e8f5e9', '#fffde7', '#fce4ec'];
+
+        function pullFromJar() {
+            jarClickCount++;
+            const jarBody = document.getElementById('jarBody');
+            const jarMessage = document.getElementById('jarMessage');
+            const jarText = document.getElementById('jarText');
+
+            // Add a note to the jar visually
+            if (jarClickCount <= 8) {
+                const note = document.createElement('div');
+                note.classList.add('jar-note');
+                note.style.backgroundColor = noteColors[Math.floor(Math.random() * noteColors.length)];
+                note.style.left = Math.random() * 120 + 'px';
+                note.style.top = (180 - jarClickCount * 20) + 'px';
+                note.style.setProperty('--rotate', (Math.random() * 40 - 20) + 'deg');
+                note.style.animation = `dropIn 0.5s ease both`;
+                note.style.animationDelay = '0.1s';
+                jarBody.appendChild(note);
+            }
+
+            // Show message
+            const randomNote = jarNotes[Math.floor(Math.random() * jarNotes.length)];
+            jarMessage.classList.add('show');
+            jarMessage.style.animation = 'none';
+            setTimeout(() => {
+                jarMessage.style.animation = 'popIn 0.5s ease';
+                jarText.textContent = '📝 "' + randomNote + '"';
+            }, 10);
+
+            createMiniConfetti(document.getElementById('jar'));
+        }
+
+        // ===== FINAL SURPRISE =====
+        function finalSurprise() {
+            // Massive confetti
+            for (let i = 0; i < 100; i++) {
+                setTimeout(() => createConfettiPiece(), i * 30);
+            }
+
+            // Show alert after a moment
+            setTimeout(() => {
+                const msg = "🌸 Amna Noor! 🌸\n\nYou are TRULY appreciated!\n\nThank you for being the best class fellow anyone could ask for!\n\nYour understanding heart, your cute angry moments, your amazing listening skills — EVERYTHING about you makes you special!\n\nNever stop being you! 💜✨\n\n- From someone who's grateful to know you 🌟";
+                alert(msg);
+            }, 1500);
+        }
+
+        // ===== EASTER EGG =====
+        let easterOpen = false;
+
+        function toggleEasterEgg() {
+            const popup = document.getElementById('easterEggPopup');
+            easterOpen = !easterOpen;
+            if (easterOpen) {
+                popup.classList.add('show');
+            } else {
+                popup.classList.remove('show');
+            }
+        }
+
+        // ===== SCROLL REVEAL =====
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+        // ===== HOVER SOUND EFFECT (VISUAL) =====
+        document.querySelectorAll('button, .quality-card, .jar, .easter-egg').forEach(el => {
+            el.addEventListener('mouseenter', () => {
+                el.style.transition = 'all 0.3s ease';
+            });
+        });
+
+        // ===== KONAMI CODE EASTER EGG =====
+        let konamiCode = [];
+        const konamiSequence = ['ArrowUp', 'ArrowUp', 'ArrowDown', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'ArrowLeft', 'ArrowRight', 'b', 'a'];
+
+        document.addEventListener('keydown', (e) => {
+            konamiCode.push(e.key);
+            if (konamiCode.length > konamiSequence.length) {
+                konamiCode.shift();
+            }
+            if (JSON.stringify(konamiCode) === JSON.stringify(konamiSequence)) {
+                for (let i = 0; i < 200; i++) {
+                    setTimeout(() => createConfettiPiece(), i * 15);
+                }
+                alert("🎉🌸 SECRET UNLOCKED! 🌸🎉\n\nAmna Noor is officially declared the BEST class fellow in the universe!\n\n🏆 Certificate of Awesomeness 🏆\n\nAwarded to: Amna Noor\nFor: Being absolutely amazing!");
+                konamiCode = [];
+            }
+        });
+
+        // ===== TITLE ANIMATION =====
+        const titles = [
+            "✨ Thank You Amna! ✨",
+            "🌸 You're Amazing! 🌸",
+            "💜 Best Class Fellow 💜",
+            "🌟 Amna Noor 🌟",
+            "🎀 Gratitude Page 🎀"
+        ];
+        let titleIndex = 0;
+
+        setInterval(() => {
+            titleIndex = (titleIndex + 1) % titles.length;
+            document.title = titles[titleIndex];
+        }, 3000);
+    </script>
+</body>
+</html>
